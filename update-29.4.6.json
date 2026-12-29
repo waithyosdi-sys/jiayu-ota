@@ -1,0 +1,17 @@
+{
+  "id": "2fc45623-f0de-48b2-b009-a12f1196ea46",
+  "type": "script",
+  "name": "嘉隅 · 黎昭昭 29.4.6 一次性更新",
+  "enabled": false,
+  "info": "在黎昭昭单人聊天中启用。仅用于 29.4.0 至 29.4.5 官方同名卡，确认后替换卡内修改。",
+  "button": {
+    "enabled": false,
+    "buttons": []
+  },
+  "data": {},
+  "export_with": {
+    "data": false,
+    "button": false
+  },
+  "content": "(async()=>{\nconst h=window.parent,ctx=()=>h.SillyTavern.getContext(),get=()=>ctx().characters?.[ctx().characterId],avatar=get()?.avatar;\nif(!avatar||ctx().groupId)return;\nconst eligible=d=>d?.name==='黎昭昭'&&/^29\\.4\\.[0-5]$/.test(d.character_version)&&String(d.character_book?.name||d.extensions?.world).startsWith('嘉隅实验高中_黎昭昭_v');\nif(!eligible(get().data))return;\nasync function post(action,body){\n const r=await h.fetch('/api/characters/'+action,{method:'POST',headers:ctx().getRequestHeaders(),body:JSON.stringify(body),signal:AbortSignal.timeout(30000)});\n if(!r.ok)throw Error(action+' HTTP '+r.status);\n if(action==='get')return (await r.json()).data;\n}\nconst k=Symbol.for('jiayu.2946.busy');\nif(h[k])return;\nh[k]=true;\ntry{\n const prev=await post('get',{avatar_url:avatar});\n if(!eligible(prev)||get()?.avatar!==avatar||ctx().groupId)return;\n if(!h.confirm('将 '+avatar+' 从 v'+prev.character_version+' 升级至 v29.4.6？将下载官方卡并替换设定、内置世界书、正则和可执行脚本，本地卡内修改会被覆盖。请先导出备份。不会写入聊天文件。'))return;\n const res=await h.fetch('https://raw.githubusercontent.com/waithyosdi-sys/jiayu-ota/main/card_latest.json?t='+Date.now(),{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(30000)});\n if(!res.ok)throw Error('GitHub HTTP '+res.status);\n const bytes=await res.arrayBuffer();\n if(!h.crypto?.subtle)throw Error('请使用 localhost 或 HTTPS 打开酒馆以校验更新包');\n const hash=Array.from(new Uint8Array(await h.crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');\n if(hash!=='1d59dee6d453e496da7175b30f62795345cf40b55301b1dce0c7c8952710629a')throw Error('版本或文件校验不符，请查看仓库最新说明');\n const data=JSON.parse(new TextDecoder().decode(bytes)).data;\n const now=await post('get',{avatar_url:avatar});\n if(JSON.stringify(prev)!==JSON.stringify(now)||get()?.avatar!==avatar||ctx().groupId||data.character_version!=='29.4.6'||data.name!=='黎昭昭')throw Error('角色或版本已变，请刷新核对');\n const payload={avatar,data,character_version:data.character_version,creatorcomment:data.creator_notes};\n for(const key of ['description','personality','scenario','first_mes','mes_example'])payload[key]=data[key];\n await post('merge-attributes',payload);\n const saved=await post('get',{avatar_url:avatar});\n for(const key of ['character_version','alternate_greetings','character_book'])if(JSON.stringify(saved[key])!==JSON.stringify(data[key]))throw Error('回读不一致 '+key);\n for(const key of ['world','regex_scripts','tavern_helper'])if(JSON.stringify(saved.extensions[key])!==JSON.stringify(data.extensions[key]))throw Error('回读不一致 '+key);\n h.alert('已核对 v29.4.6。请刷新酒馆，停用此一次性更新脚本，确认新卡的酒馆助手和角色正则已启用。');\n}catch(e){h.alert('更新未能确认完成，请刷新核对卡版本。'+e.message)}finally{delete h[k]}\n})();"
+}
