@@ -21,6 +21,160 @@
   },
   "groups": [
     {
+      "person": "zhao",
+      "kind": "story",
+      "path": "assets/zhao/story/fd4554059ac7f2f096d9/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "moon",
+      "kind": "qq",
+      "path": "assets/moon/qq/e924e52affb3b1be4d7f/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "moon",
+      "kind": "dialogue",
+      "path": "assets/moon/dialogue/eca5608ea58280107b16/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "moon",
+      "kind": "portrait",
+      "path": "assets/moon/portrait/530f810a68206367d5f9/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "jiaxin",
+      "kind": "qq",
+      "path": "assets/jiaxin/qq/bc7f55235a675deb32a3/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "jiaxin",
+      "kind": "dialogue",
+      "path": "assets/jiaxin/dialogue/a310620294ea2471955d/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "jiaxin",
+      "kind": "portrait",
+      "path": "assets/jiaxin/portrait/f7b4e8afa448cd420912/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "sheng",
+      "kind": "qq",
+      "path": "assets/sheng/qq/8b316cdc32b1c8a89be4/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "sheng",
+      "kind": "dialogue",
+      "path": "assets/sheng/dialogue/ccd663153ffecbc32ce8/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "sheng",
+      "kind": "portrait",
+      "path": "assets/sheng/portrait/fd440fdd62a5c2c2692f/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng1",
+      "kind": "qq",
+      "path": "assets/cheng1/qq/019ebf23d5bea5f98c05/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng1",
+      "kind": "dialogue",
+      "path": "assets/cheng1/dialogue/508e582bfd26b966afeb/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng1",
+      "kind": "portrait",
+      "path": "assets/cheng1/portrait/0c0757b9ff0252e94c64/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "peach",
+      "kind": "qq",
+      "path": "assets/peach/qq/e19c225c55d271dfa45d/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "peach",
+      "kind": "dialogue",
+      "path": "assets/peach/dialogue/b15d88fe10fc3dc1708e/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "peach",
+      "kind": "portrait",
+      "path": "assets/peach/portrait/7e227a1feafb4265cfc3/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng2",
+      "kind": "qq",
+      "path": "assets/cheng2/qq/412e56358d6dba3048c9/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng2",
+      "kind": "dialogue",
+      "path": "assets/cheng2/dialogue/2d0f65bc6047865c03a5/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng2",
+      "kind": "portrait",
+      "path": "assets/cheng2/portrait/6df8731af283a358f40b/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "zhao",
+      "kind": "qq",
+      "path": "assets/zhao/qq/cfe31a508f922adc18a6/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "zhao",
+      "kind": "dialogue",
+      "path": "assets/zhao/dialogue/59920baabb77bf81a7b5/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "zhao",
+      "kind": "portrait",
+      "path": "assets/zhao/portrait/f874ad8a5a119c3a416a/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
       "person": "jiaxin",
       "kind": "portrait",
       "path": "assets/jiaxin/portrait/3d94dae68409c9ae44c7/{n}.webp",
