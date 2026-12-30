@@ -1,0 +1,73 @@
+{
+  "people": {
+    "zhao": "黎昭昭",
+    "sheng": "江胜男",
+    "cheng1": "虞小橙",
+    "cheng2": "黎小澄",
+    "moon": "凤熙月",
+    "peach": "许乔乔",
+    "jiaxin": "尚嘉欣",
+    "player": "玩家",
+    "others": "群像",
+    "campus": "校园"
+  },
+  "kinds": {
+    "portrait": "状态立绘",
+    "dialogue": "对白头像",
+    "qq": "QQ 头像",
+    "scene": "场景",
+    "story": "剧情插图",
+    "other": "其他"
+  },
+  "groups": [
+    {
+      "person": "zhao",
+      "kind": "dialogue",
+      "path": "avatars/zhao.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "sheng",
+      "kind": "dialogue",
+      "path": "avatars/sheng.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng1",
+      "kind": "dialogue",
+      "path": "avatars/cheng1.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng2",
+      "kind": "dialogue",
+      "path": "avatars/cheng2.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "moon",
+      "kind": "dialogue",
+      "path": "avatars/moon.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "peach",
+      "kind": "dialogue",
+      "path": "avatars/peach.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "jiaxin",
+      "kind": "dialogue",
+      "path": "avatars/jiaxin.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    }
+  ]
+}
