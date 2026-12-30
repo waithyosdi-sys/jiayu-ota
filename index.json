@@ -22,6 +22,41 @@
   "groups": [
     {
       "person": "zhao",
+      "kind": "portrait",
+      "path": "assets/zhao/portrait/398d31838de57a84a68f/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng1",
+      "kind": "portrait",
+      "path": "assets/cheng1/portrait/5649b6b658fd0adf5bdd/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "moon",
+      "kind": "portrait",
+      "path": "assets/moon/portrait/1eb3e6f90b2a96a09d79/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "peach",
+      "kind": "portrait",
+      "path": "assets/peach/portrait/c8c18928b6b779020f6c/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "jiaxin",
+      "kind": "portrait",
+      "path": "assets/jiaxin/portrait/95f9fd33e524aeeec9b4/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "zhao",
       "kind": "story",
       "path": "assets/zhao/story/fd4554059ac7f2f096d9/{n}.webp",
       "count": 2,
