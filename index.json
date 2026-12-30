@@ -21,17 +21,52 @@
   },
   "groups": [
     {
-      "person": "zhao",
+      "person": "jiaxin",
       "kind": "portrait",
-      "path": "assets/zhao/portrait/3d94dae68409c9ae44c7/{n}.webp",
+      "path": "assets/jiaxin/portrait/3d94dae68409c9ae44c7/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "peach",
+      "kind": "portrait",
+      "path": "assets/peach/portrait/3b1dc49b0ad822a2ee91/{n}.webp",
+      "count": 2,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "moon",
+      "kind": "portrait",
+      "path": "assets/moon/portrait/fcfbb206128fa7becfd5/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng2",
+      "kind": "portrait",
+      "path": "assets/cheng2/portrait/079b27cb3526bb86c4c1/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "cheng1",
+      "kind": "portrait",
+      "path": "assets/cheng1/portrait/b7371a686a81955d7b79/{n}.webp",
       "count": 1,
       "day": "2026-12-30"
     },
     {
       "person": "zhao",
       "kind": "portrait",
-      "path": "assets/zhao/portrait/ca8ecd49a1c87ba288e7/{n}.webp",
-      "count": 6,
+      "path": "assets/zhao/portrait/45715e661a5a7b68a2b8/{n}.webp",
+      "count": 1,
+      "day": "2026-12-30"
+    },
+    {
+      "person": "sheng",
+      "kind": "portrait",
+      "path": "assets/sheng/portrait/5d3d78e643dd0d853cce/{n}.webp",
+      "count": 1,
       "day": "2026-12-30"
     },
     {
